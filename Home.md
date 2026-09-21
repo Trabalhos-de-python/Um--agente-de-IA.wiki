@@ -1,4 +1,3 @@
-
 # Wiki — Um Agente de IA
 
 ## 1) Visão geral
